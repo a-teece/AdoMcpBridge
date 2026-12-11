@@ -6,6 +6,13 @@ and the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format.
 `release-please` maintains entries below this line from Conventional
 Commit messages — do not hand-edit released sections.
 
+## [0.1.25](https://github.com/a-teece/AdoMcpBridge/compare/v0.1.24...v0.1.25) (2026-12-11)
+
+
+### Features
+
+* add ado_bridge_wit_search native tool ([#94](https://github.com/a-teece/AdoMcpBridge/issues/94)) ([e0babaa](https://github.com/a-teece/AdoMcpBridge/commit/e0babaa7b163be095f5c2327d2f09edd8589b367))
+
 ## [0.1.24](https://github.com/a-teece/AdoMcpBridge/compare/v0.1.23...v0.1.24) (2026-10-04)
 
 
